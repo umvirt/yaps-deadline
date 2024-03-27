@@ -2,7 +2,41 @@
 class defaultController extends Controller{
 	function defaultAct(){
 
+echo "<h2>Current date</h2>".current_date();
+
+$s="<tr><th>ID</th><th>Owner</th><th>Date</th><th>Name</th><th>Description</th></tr>";
+
+echo "<h2>Upcoming deadlines</h2>";
+
+foreach($this->yaps->Deadline->dates->actualitems() as $v){
+$s.="<tr><td><a href=".$this->yaps->config['site_path']."/deadline/view/$v->id>$v->id</a></td><td>$v->owner</td><td>$v->date</td><td>$v->name</td><td>$v->description</td></tr>";
+}
+
+echo "<table border=1>$s</table>";
+
+
+
 	}
+
+
+function viewAct(){
+
+$objs=$this->yaps->Deadline->dates->item(@$_REQUEST['id']);
+
+//var_dump($obj);
+//exit;
+foreach($objs as $obj){
+
+echo 'Date: '.$obj->date;
+echo '<br/>Name: '.$obj->name;
+echo '<br/>Description: '.$obj->description;
+
+}
+
+
+
+}
+
 
 
         function rchartAct(){

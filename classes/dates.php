@@ -76,6 +76,16 @@ $this->db->execute($sql);
 return $this->mapper($this->db->dataset);
 }
 
+function actualitems(){
+$sql=$this->items_sql." where date>=current_date() order by date";
+//$sql.=" where r.`release`=\"$release\"";
+//$sql.=" order by p.id";
+$this->db->execute($sql);
+return $this->mapper($this->db->dataset);
+}
+
+
+
 function item($id){
 $sql=$this->items_sql." where id=$id";
 $this->db->execute($sql);
