@@ -22,8 +22,8 @@ $date=$dom->createElement('dates');
 
 $date->appendChild($dom->createElement('id',$v->id));
 $date->appendChild($dom->createElement('date',$v->date));
-$date->appendChild($dom->createElement('name',$v->name));
-$date->appendChild($dom->createElement('description',$v->description));
+$date->appendChild($dom->createElement('name',base64_encode($v->name)));
+$date->appendChild($dom->createElement('description',base64_encode($v->description)));
 
 
 $dates->appendChild($date);
