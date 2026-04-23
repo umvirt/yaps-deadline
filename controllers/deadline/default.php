@@ -1,60 +1,52 @@
 <?php
-
+/**
+ * @package Deadline
+ */
 namespace Yaps\Controllers\deadlineNamespace;
-
+/**
+ * default Controller
+ */
 class defaultController extends \Yaps\YapsController
 {
+    /**
+     * default action
+     */
     public function defaultAct()
     {
-
-        echo "<h2>Current date</h2>" . current_date();
-
+        // set header
+        echo "<h2>Current date " . current_date()."</h2>";
+        // init table buffer
         $s = "<tr><th>ID</th><th>Owner</th><th>Date</th><th>Name</th><th>Description</th></tr>";
-
+        // set header
         echo "<h2>Upcoming deadlines</h2>";
-
+        // process actual dates
         foreach ($this->yaps->Deadline->dates->actualitems() as $v) {
+            // add table row
             $s .= "<tr><td><a href=" . $this->yaps->config['site_path'] . "/deadline/view/$v->id>$v->id</a></td><td>$v->owner</td><td>$v->date</td><td>$v->name</td><td>$v->description</td></tr>";
         }
-
+        //return table
         echo "<table border=1>$s</table>";
-
-
-
     }
-
-
+    /**
+     * view date action
+     */
     public function viewAct()
     {
-
+        // get dates with specific id
         $objs = $this->yaps->Deadline->dates->item(@$_REQUEST['id']);
-
-        //var_dump($obj);
-        //exit;
+        // process each date
         foreach ($objs as $obj) {
-
+            //show date info
             echo 'Date: ' . $obj->date;
             echo '<br/>Name: ' . $obj->name;
             echo '<br/>Description: ' . $obj->description;
-
         }
-
-
-
     }
-
-
-
+    /**
+     * Round chart action
+     */
     public function rchartAct()
     {
-        //echo "xxx";
-
-        //foreach($this->yaps->Deadline->dates->dates() as $v){
-        //echo $v['count'];
-        //}
-
-
-        //===================
         ?>
 <div class="container">
 <canvas width="800" height="800"></canvas>
@@ -436,15 +428,5 @@ canvas.addEventListener( 'wheel', (e) => adjustZoom(e.deltaY*SCROLL_SENSITIVITY)
 </script>
 </html>
 <?php
-    //==================
-
-
-
-
-}
-
-
-
-
-
+    }
 }
