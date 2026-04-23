@@ -1,5 +1,6 @@
 <?php
-class DeadlineDate{
+namespace Deadline;
+class Date{
 var $id;
 var $user;
 var $date;
@@ -7,7 +8,7 @@ var $name;
 var $description;
 }
 
-class DeadlineDates {
+class Dates {
 function __construct($db){
 $this->db=$db;
 

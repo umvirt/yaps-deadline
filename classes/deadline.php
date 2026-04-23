@@ -1,9 +1,9 @@
 <?php
 
-class Deadline extends YapsModule {
+class Deadline extends \Yaps\YapsModule {
 function __construct($db){
 $this->db=$db;
-$this->dates=new DeadlineDates($db);
+$this->dates=new \Deadline\Dates($db);
 }
 
 

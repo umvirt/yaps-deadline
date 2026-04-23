@@ -16,10 +16,12 @@ echo "<li><a href=".$Yaps->config['site_path']."/deadline>Deadline</a>";
 
 echo "<ul>";
 echo "<li><a href=".$Yaps->config['site_path']."/deadline/rchart>RChart</a>";
+if($Yaps->user->is_logined()){
 echo "<li><a href=".$Yaps->config['site_path']."/deadline/dates>Dates</a>";
 echo "<ul>";
 echo "<li><a href=".$Yaps->config['site_path']."/deadline/dates/newdate>New date</a>";
 echo "</ul>";
+}
 
 echo "</ul>";
 

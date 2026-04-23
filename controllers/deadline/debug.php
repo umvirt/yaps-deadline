@@ -1,5 +1,8 @@
 <?php
-class debugController extends Controller{
+
+namespace Yaps\Controllers\deadlineNamespace;
+
+class debugController extends \Yaps\YapsController{
 	function defaultAct(){
 
 }

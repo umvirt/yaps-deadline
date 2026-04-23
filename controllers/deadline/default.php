@@ -1,5 +1,9 @@
 <?php
-class defaultController extends Controller{
+
+namespace Yaps\Controllers\deadlineNamespace;
+
+
+class defaultController extends \Yaps\YapsController{
 	function defaultAct(){
 
 echo "<h2>Current date</h2>".current_date();

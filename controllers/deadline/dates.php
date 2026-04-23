@@ -1,5 +1,8 @@
 <?php
-class datesController extends Controller{
+
+namespace Yaps\Controllers\deadlineNamespace;
+
+class datesController extends \Yaps\YapsController{
 	function defaultAct(){
 
 
