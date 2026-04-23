@@ -2,18 +2,18 @@
 
 namespace Yaps\Controllers\deadlineNamespace;
 
-class debugController extends \Yaps\YapsController{
-	function defaultAct(){
+class debugController extends \Yaps\YapsController
+{
+    public function defaultAct() {}
 
-}
+    public function backupxmlRawAct()
+    {
 
-function backupxmlRawAct(){
+        //echo 'xxx';
+        echo($this->yaps->Deadline->backupxml());
+        //exit;
 
-//echo 'xxx';
-echo ($this->yaps->Deadline->backupxml());
-//exit;
-
-	}
+    }
 
 
 }
