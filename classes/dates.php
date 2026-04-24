@@ -1,8 +1,11 @@
 <?php
+
 /**
  * @package Deadline
  */
+
 namespace Deadline;
+
 /**
  * Record in dates table
  */

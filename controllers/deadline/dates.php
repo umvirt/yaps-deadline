@@ -1,8 +1,11 @@
 <?php
+
 /**
  * @package Deadline
  */
+
 namespace Yaps\Controllers\deadlineNamespace;
+
 /**
  * Dates controller
  */

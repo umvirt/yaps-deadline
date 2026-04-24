@@ -2,7 +2,9 @@
 /**
  * @package Deadline
  */
+
 namespace Yaps\Controllers\deadlineNamespace;
+
 /**
  * default Controller
  */
@@ -14,7 +16,7 @@ class defaultController extends \Yaps\YapsController
     public function defaultAct()
     {
         // set header
-        echo "<h2>Current date " . current_date()."</h2>";
+        echo "<h2>Current date " . current_date() . "</h2>";
         // init table buffer
         $s = "<tr><th>ID</th><th>Owner</th><th>Date</th><th>Name</th><th>Description</th></tr>";
         // set header
