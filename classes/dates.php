@@ -88,7 +88,7 @@ class Dates
      *
      * Convert dataset to objects list
      *
-     * @var array $dataset dataset
+     * @param array $dataset dataset
      * @return array<\Deadline\Date> dates objects list
      */
     public function mapper($dataset)
@@ -143,7 +143,7 @@ class Dates
     /**
      * Get rows with specific id
      *
-     * @var int $id row id
+     * @param int $id row id
      * @return array<\Deadline\Date> dates objects list
      */
     public function item($id)
@@ -172,8 +172,8 @@ class Dates
     /**
      * Save changes in object
      *
-     * @param \Deadline\Date $obj object to add
-     * return bool saving status
+     * @param \Deadline\Date $obj object to save
+     * @return bool saving status
      */
     public function save($obj)
     {
